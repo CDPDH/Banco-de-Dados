@@ -1,0 +1,28 @@
+-- 1. Criação da Tabela
+-- Se a tabela ALUNOS já existir, ela não será recriada.
+CREATE TABLE IF NOT EXISTS ALUNOS ( 
+ID INTEGER PRIMARY KEY AUTOINCREMENT,
+NOME TEXT NOT NULL,
+IDADE INT NOT NULL,
+CURSO TEXT NOT NULL
+);
+
+--2. Inserção de Registros
+-- Adiciona Oito novos alunos à tabela.
+INSERT INTO ALUNOS (NOME, IDADE, CURSO) VALUES ('João Silva', 20, 'Engenharia de Software');
+INSERT INTO ALUNOS (NOME, IDADE, CURSO) VALUES ('Maria Santos', 22, 'Ciência da Computação');
+INSERT INTO ALUNOS (NOME, IDADE, CURSO) VALUES ('Pedro Almeida', 19, 'ADS');
+INSERT INTO ALUNOS (NOME, IDADE, CURSO) VALUES ('Ana Rodrigues', 21, 'Design Gráfico');
+INSERT INTO ALUNOS (NOME, IDADE, CURSO) VALUES ('Fernanda Oliveira', 20, 'Ciência da Computação');
+INSERT INTO ALUNOS (NOME, IDADE, CURSO) VALUES ('Hugo Souza', 21, 'Ciência da Computação');
+INSERT INTO ALUNOS (NOME, IDADE, CURSO) VALUES ('Helena Soares', 19, 'ADS');
+INSERT INTO ALUNOS (NOME, IDADE, CURSO) VALUES ('Júlio Gomes', 23, 'ADS');
+
+--3. Consulta de Registros
+-- Exibe todos os registros da tabela ALUNOS
+SELECT * FROM ALUNOS;
+
+--Exemplo de Consulta com filtro
+--Exibe apenas os alunos com idade acima de 20 anos.
+SELECT NOME, CURSO FROM ALUNOS WHERE IDADE > 18;
+SELECT NOME, IDADE, CURSO FROM ALUNOS WHERE CURSO IN ('Ciência da Computação', 'ADS');
